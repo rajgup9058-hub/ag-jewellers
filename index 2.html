@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b0b">
+<title>AG JEWELLERS | Live Market Rates</title>
+<style>
+:root{--bg:#090909;--panel:#151515;--gold:#d8b45a;--muted:#aaa;--line:#2a2a2a;--green:#55c98a;--red:#ff7777}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f1e8;font-family:Arial,Helvetica,sans-serif}
+header{padding:28px 18px 22px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(135deg,#17130a,#090909 65%)}
+.brand{font-size:12px;letter-spacing:5px;color:var(--gold);font-weight:bold}
+h1{margin:10px 0 5px;font-size:clamp(25px,5vw,38px);letter-spacing:2px}
+.sub{color:var(--muted);font-size:13px}.wrap{max-width:1050px;margin:auto;padding:20px 14px 50px}
+.notice{border:1px solid #6b5524;background:#211b0d;color:#e9d59d;padding:12px 14px;border-radius:10px;font-size:13px;line-height:1.5;margin-bottom:20px}
+.section-title{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:18px;margin:25px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px}
+.label{font-size:13px;color:var(--muted)}.price{font-size:25px;font-weight:700;margin:9px 0 5px}.unit{font-size:12px;color:var(--muted)}
+.tag{display:inline-block;color:#e5cc86;background:#302711;padding:5px 8px;border-radius:20px;font-size:11px;margin-top:10px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:13px 12px;border-bottom:1px solid var(--line);font-size:13px}
+th{color:var(--gold);font-weight:600}td{color:#eee}tr:last-child td{border-bottom:0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px;margin-top:12px}
+input{width:100%;background:#090909;border:1px solid #444;color:white;padding:12px;border-radius:8px;margin:7px 0 13px;font-size:16px}
+button{background:var(--gold);border:0;color:#111;padding:12px 17px;border-radius:8px;font-weight:bold;cursor:pointer}
+.result{font-size:23px;color:var(--gold);font-weight:bold;margin-top:12px}
+.small{font-size:12px;color:var(--muted);line-height:1.5}
+footer{text-align:center;color:#888;font-size:12px;padding:25px 12px;border-top:1px solid var(--line)}
+a{color:var(--gold)}
+@media(max-width:520px){th,td{padding:10px 7px;font-size:12px}.price{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">AG JEWELLERS</div>
+  <h1>LIVE MARKET RATES</h1>
+  <div class="sub">Gold • Silver • Bullion Market</div>
+</header>
+<main class="wrap">
+  <div class="notice"><b>Rate feed setup pending:</b> Is demo page par abhi verified live prices connect nahi hain. Koi dummy rate customer ko live rate ke roop mein nahi dikhaya jayega. Publish karne se pehle authorised data source/API connect karein.</div>
+
+  <div class="section-title">✦ GOLD RATES</div>
+  <div class="grid">
+    <div class="card"><div class="label">24K Gold</div><div class="price">—</div><div class="unit">₹ / gram</div><span class="tag">Feed not connected</span></div>
+    <div class="card"><div class="label">22K Gold</div><div class="price">—</div><div class="unit">₹ / gram</div><span class="tag">Feed not connected</span></div>
+    <div class="card"><div class="label">20K Gold</div><div class="price">—</div><div class="unit">₹ / gram</div><span class="tag">Feed not connected</span></div>
+    <div class="card"><div class="label">18K Gold</div><div class="price">—</div><div class="unit">₹ / gram</div><span class="tag">Feed not connected</span></div>
+  </div>
+
+  <div class="section-title">✦ SILVER RATES</div>
+  <div class="grid">
+    <div class="card"><div class="label">999 Fine Silver</div><div class="price">—</div><div class="unit">₹ / gram</div><span class="tag">Feed not connected</span></div>
+    <div class="card"><div class="label">925 Silver</div><div class="price">—</div><div class="unit">₹ / gram</div><span class="tag">Feed not connected</span></div>
+  </div>
+
+  <div class="section-title">✦ BUY / SELL BOARD</div>
+  <div class="panel">
+    <div class="small">Shop ke customer-facing buy/sell rates yahan dikhaye ja sakte hain. Inhe verified local shop rates ya authorised feed se update karna hoga.</div>
+    <table><thead><tr><th>Metal / Purity</th><th>Buy (₹/g)</th><th>Sell (₹/g)</th></tr></thead>
+    <tbody>
+      <tr><td>Gold 24K</td><td>—</td><td>—</td></tr><tr><td>Gold 22K</td><td>—</td><td>—</td></tr>
+      <tr><td>Gold 20K</td><td>—</td><td>—</td></tr><tr><td>Gold 18K</td><td>—</td><td>—</td></tr>
+      <tr><td>Silver 999</td><td>—</td><td>—</td></tr><tr><td>Silver 925</td><td>—</td><td>—</td></tr>
+    </tbody></table>
+  </div>
+
+  <div class="section-title">✦ MCX FUTURES</div>
+  <div class="panel">
+    <div class="small">Gold aur Silver futures ke LTP, bid, ask, day high/low aur chart yahan embed kiye ja sakte hain. Real-time MCX data ke liye exchange/data-vendor ki applicable licence aur redistribution permission zaroori ho sakti hai. Free public widgets aksar delayed ya limited hote hain.</div>
+    <p><a href="https://www.tradingview.com/markets/commodities/" target="_blank" rel="noopener">Open commodity market charts ↗</a></p>
+  </div>
+
+  <div class="section-title">✦ CONTACT AG JEWELLERS</div>
+  <div class="panel">
+    <div class="small">For enquiries and rate confirmation, contact us on WhatsApp.</div>
+    <p><a href="https://wa.me/918476069725" target="_blank" rel="noopener"><button>WhatsApp: 8476069725</button></a></p>
+  </div>
+
+  <div class="section-title">✦ GOLD PURITY CALCULATOR</div>
+  <div class="panel">
+    <label class="small" for="rate">24K gold rate (₹ per gram)</label>
+    <input id="rate" type="number" min="0" step="0.01" placeholder="Enter verified 24K rate">
+    <label class="small" for="weight">Gold weight (grams)</label>
+    <input id="weight" type="number" min="0" step="0.001" placeholder="Enter weight">
+    <button onclick="calculate()">Calculate gold value</button>
+    <div class="result" id="result">₹ —</div>
+    <div class="small">Indicative metal value only. Making charges, stones, taxes and shop-specific adjustments are not included.</div>
+  </div>
+</main>
+<footer>AG JEWELLERS • Agra<br>Rates are subject to confirmation at the store. Market data may be delayed depending on the data provider.</footer>
+<script>
+function calculate(){
+ const r=Number(document.getElementById('rate').value);
+ const w=Number(document.getElementById('weight').value);
+ const out=document.getElementById('result');
+ if(!(r>0&&w>0)){out.textContent='Please enter valid rate and weight.';return;}
+ out.textContent='₹ '+(r*w).toLocaleString('en-IN',{maximumFractionDigits:2});
+}
+</script>
+</body>
+</html>
